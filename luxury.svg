@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="900" height="290">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="0.55" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A0A05"/>
+      <stop offset="1" stop-color="#2A1208"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="290" rx="16" fill="url(#bg)"/>
+  <rect x="6" y="6" width="888" height="278" rx="12" fill="none" stroke="#F59E0B" stroke-opacity="0.35"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="4" fill="#FDE7C8" text-anchor="middle">
+
+    <!-- Row 1 -->
+    <g transform="translate(75 70)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 3h12l4 6-10 12L2 9z"/><path d="M11 3L8 9l4 12 4-12-3-6"/><path d="M2 9h20"/>
+      </g>
+      <text y="68">JEWELRY</text>
+    </g>
+
+    <g transform="translate(225 70)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="0.3s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 18L4 7l5 5 3-8 3 8 5-5 2 11z"/><path d="M2 21h20"/>
+      </g>
+      <text y="68">COUTURE</text>
+    </g>
+
+    <g transform="translate(375 70)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="0.6s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="8" width="18" height="13" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/><path d="M3 13h18"/>
+      </g>
+      <text y="68">HANDBAGS</text>
+    </g>
+
+    <g transform="translate(525 70)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="0.9s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="6" y="9" width="12" height="12" rx="3"/><rect x="10" y="5" width="4" height="4"/><rect x="9" y="2" width="6" height="3" rx="1"/>
+      </g>
+      <text y="68">FRAGRANCE</text>
+    </g>
+
+    <g transform="translate(675 70)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="1.2s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="7"/><polyline points="12 9 12 12 13.5 13.5"/>
+        <path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"/>
+      </g>
+      <text y="68">WATCHES</text>
+    </g>
+
+    <g transform="translate(825 70)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="1.5s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 2h8l-.8 9a3.2 3.2 0 0 1-6.4 0z"/><path d="M12 14v6"/><path d="M8 22h8"/><path d="M9 6h6"/>
+      </g>
+      <text y="68">CHAMPAGNE</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(75 190)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="0.2s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>
+      </g>
+      <text y="68">PHOTOSHOOTS</text>
+    </g>
+
+    <g transform="translate(225 190)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+      </g>
+      <text y="68">TRAVEL</text>
+    </g>
+
+    <g transform="translate(375 190)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="0.8s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 17a7 7 0 0 1 14 0"/><path d="M2 17h20"/><path d="M12 4v3"/><path d="M4.2 9.2l2 2"/><path d="M19.8 9.2l-2 2"/><path d="M6 21h12"/>
+      </g>
+      <text y="68">GOLDEN HOUR</text>
+    </g>
+
+    <g transform="translate(525 190)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="1.1s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </g>
+      <text y="68">NIGHT OWL</text>
+    </g>
+
+    <g transform="translate(675 190)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="1.4s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+      </g>
+      <text y="68">MUSIC</text>
+    </g>
+
+    <g transform="translate(825 190)">
+      <circle r="40" fill="#1A0A05" stroke="#F59E0B" stroke-opacity="0.3"><animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="4s" begin="1.7s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-26.4 -26.4) scale(2.2)" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+      </g>
+      <text y="68">WORLDWIDE</text>
+    </g>
+  </g>
+</svg>
