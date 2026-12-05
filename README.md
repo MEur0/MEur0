@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:1A0A05,45:C2410C,100:F59E0B&height=240&section=header&text=MEuro&fontColor=FDE7C8&fontSize=64&fontAlignY=40&desc=Golden%20hour%20%C2%B7%20Tokyo%20%E2%86%94%20Moscow&descColor=FDE7C8&descSize=16&descAlignY=62" />
+  <img src="./hero.svg" width="100%" alt="MEuro" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=FBBF24&center=true&vCenter=true&width=640&lines=Model+%C2%B7+Muse+%C2%B7+Dreamer;Luxury+is+a+state+of+mind;Golden+hour+is+my+favorite+filter;Tokyo+%E2%86%94+Moscow" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=F5C26B&center=true&vCenter=true&width=640&lines=Model+%C2%B7+Muse+%C2%B7+Dreamer;Golden+hour+is+my+favorite+filter;Tokyo+%E2%86%94+Moscow;Luxury+is+a+state+of+mind" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KUROV-SYSTEMS-F59E0B?style=for-the-badge&labelColor=1A0A05" />
-  <img src="https://img.shields.io/badge/TOKYO_%E2%86%94_MOSCOW-FB7185?style=for-the-badge&labelColor=1A0A05" />
-  <img src="https://img.shields.io/badge/GOLDEN-HOUR-FDE7C8?style=for-the-badge&labelColor=1A0A05" />
+  <img src="https://img.shields.io/badge/KUROV-SYSTEMS-F5C26B?style=for-the-badge&labelColor=0B0507" />
+  <img src="https://img.shields.io/badge/TOKYO_%E2%86%94_MOSCOW-FB7185?style=for-the-badge&labelColor=0B0507" />
+  <img src="https://img.shields.io/badge/GOLDEN-HOUR-FDE7C8?style=for-the-badge&labelColor=0B0507" />
 </p>
 
 ## 💎 Luxury & Lifestyle
@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MEur0&style=for-the-badge&color=F59E0B&labelColor=1A0A05&label=GOLDEN+VISITORS" />
+  <img src="https://komarev.com/ghpvc/?username=MEur0&style=for-the-badge&color=F5C26B&labelColor=0B0507&label=GOLDEN+VISITORS" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:1A0A05&height=110&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:9F1239,100:0B0507&height=110&section=footer" />
 </p>
