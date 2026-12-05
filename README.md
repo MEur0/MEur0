@@ -12,65 +12,20 @@
   <img src="https://img.shields.io/badge/GOLDEN-HOUR-FDE7C8?style=for-the-badge&labelColor=1A0A05" />
 </p>
 
-## 💎 Luxury & Style
+## 💎 Luxury & Lifestyle
 
-<table align="center">
-  <tr>
-    <td align="center" width="130"><h2>👗</h2>Haute Couture</td>
-    <td align="center" width="130"><h2>👠</h2>Heels</td>
-    <td align="center" width="130"><h2>👜</h2>Handbags</td>
-    <td align="center" width="130"><h2>💍</h2>Jewelry</td>
-    <td align="center" width="130"><h2>⌚</h2>Watches</td>
-    <td align="center" width="130"><h2>🧴</h2>Fragrance</td>
-  </tr>
-  <tr>
-    <td align="center"><h2>🕶️</h2>Sunglasses</td>
-    <td align="center"><h2>🧥</h2>Silk &amp; Fur</td>
-    <td align="center"><h2>💄</h2>Red Lips</td>
-    <td align="center"><h2>🪞</h2>Vanity</td>
-    <td align="center"><h2>🌹</h2>Roses</td>
-    <td align="center"><h2>🥂</h2>Champagne</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./luxury.svg" width="100%" alt="Luxury and lifestyle" />
+</p>
 
-## ✈️ Travel & Places
+## 🖤 Favorites
 
-<table align="center">
-  <tr>
-    <td align="center" width="130"><h2>🗼</h2>Tokyo</td>
-    <td align="center" width="130"><h2>🏛️</h2>Moscow</td>
-    <td align="center" width="130"><h2>✈️</h2>Business Class</td>
-    <td align="center" width="130"><h2>🏨</h2>5-Star Hotels</td>
-    <td align="center" width="130"><h2>🛥️</h2>Yachts</td>
-    <td align="center" width="130"><h2>🌅</h2>Sunsets</td>
-  </tr>
-</table>
-
-## 🌸 Lifestyle & Wellness
-
-<table align="center">
-  <tr>
-    <td align="center" width="130"><h2>🧘</h2>Pilates</td>
-    <td align="center" width="130"><h2>🛁</h2>Spa Days</td>
-    <td align="center" width="130"><h2>☕</h2>Coffee</td>
-    <td align="center" width="130"><h2>🍷</h2>Wine</td>
-    <td align="center" width="130"><h2>🌿</h2>Slow Living</td>
-    <td align="center" width="130"><h2>🌙</h2>Night Owl</td>
-  </tr>
-</table>
-
-## 🎬 Creative
-
-<table align="center">
-  <tr>
-    <td align="center" width="130"><h2>📸</h2>Photoshoots</td>
-    <td align="center" width="130"><h2>🎞️</h2>Film</td>
-    <td align="center" width="130"><h2>🎨</h2>Moodboards</td>
-    <td align="center" width="130"><h2>🎧</h2>Music</td>
-    <td align="center" width="130"><h2>🎮</h2>Gaming</td>
-    <td align="center" width="130"><h2>🤖</h2>AI &amp; Tech</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/CHANEL-000000?style=for-the-badge&logo=chanel&logoColor=white" />
+  <img src="https://img.shields.io/badge/DIOR-1A0A05?style=for-the-badge&logo=dior&logoColor=FDE7C8" />
+  <img src="https://img.shields.io/badge/GUCCI-1A0A05?style=for-the-badge&logo=gucci&logoColor=F59E0B" />
+  <img src="https://img.shields.io/badge/PRADA-000000?style=for-the-badge&logo=prada&logoColor=white" />
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MEur0&style=for-the-badge&color=F59E0B&labelColor=1A0A05&label=GOLDEN+VISITORS" />
