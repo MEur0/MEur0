@@ -18,15 +18,6 @@
   <img src="./luxury.svg" width="100%" alt="Luxury and lifestyle" />
 </p>
 
-## 🖤 Favorites
-
-<p align="center">
-  <img src="https://img.shields.io/badge/CHANEL-000000?style=for-the-badge&logo=chanel&logoColor=white" />
-  <img src="https://img.shields.io/badge/DIOR-1A0A05?style=for-the-badge&logo=dior&logoColor=FDE7C8" />
-  <img src="https://img.shields.io/badge/GUCCI-1A0A05?style=for-the-badge&logo=gucci&logoColor=F59E0B" />
-  <img src="https://img.shields.io/badge/PRADA-000000?style=for-the-badge&logo=prada&logoColor=white" />
-</p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MEur0&style=for-the-badge&color=F59E0B&labelColor=1A0A05&label=GOLDEN+VISITORS" />
 </p>
